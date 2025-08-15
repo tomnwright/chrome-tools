@@ -1,10 +1,10 @@
 {
   "manifest_version": 3,
-  "name": "Show All Tab URLs",
-  "version": "1.0",
+  "name": "Tom's Chrome Tools",
+  "version": "0.1",
   "permissions": ["tabs"],
   "action": {
     "default_popup": "popup.html",
-    "default_title": "Show URLs of all tabs"
+    "default_title": "Show URLs of all tabs. Various tools to follow."
   }
 }
